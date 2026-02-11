@@ -1,0 +1,39 @@
+# ⚡ EdgePilot.OS | Kalshi Tactical Terminal
+
+**EdgePilot** is a high-density quantitative execution dashboard designed for binary prediction markets (Kalshi). It streamlines the process of identifying +EV (Positive Expected Value) opportunities by bridging the gap between internal probability modeling and market pricing.
+
+![Status: Active](https://img.shields.io/badge/Status-Active-emerald)
+![Tech: React/Vite](https://img.shields.io/badge/Stack-React%20%7C%20Vite%20%7C%20Tailwind-blue)
+![License: MIT](https://img.shields.io/badge/License-MIT-gray)
+
+## 🎯 Key Features
+
+- **The Verdict Engine:** Instant "EXECUTE" or "ABORT" signaling based on real-time edge calculation.
+- **Fair Price Discovery:** Automatically calculates the breakeven contract price based on your confidence level.
+- **Fractional Kelly Scaling:** Avoid account "blow-ups" with a risk-aggression slider that scales your Kelly Criterion position size.
+- **Contract Volume Mapping:** Direct translation of dollar-risk to Kalshi contract units.
+- **Tactical UI:** Dark-mode, high-contrast terminal interface optimized for fast decision-making.
+
+## 🧮 The Math (The Edge)
+
+The terminal uses the **Kelly Criterion** for binary outcomes to determine optimal capital allocation:
+
+$$f^* = \frac{bp - q}{b}$$
+
+Where:
+- $b$: The net odds received on the wager ($payout - 1$).
+- $p$: The probability of winning.
+- $q$: The probability of losing ($1 - p$).
+
+## 🚀 Quick Start
+
+### Installation
+```bash
+# Clone the repository
+git clone [https://github.com/YOUR_USERNAME/edge-pilot.git](https://github.com/YOUR_USERNAME/edge-pilot.git)
+
+# Install dependencies
+npm install
+
+# Start the terminal
+npm run dev
